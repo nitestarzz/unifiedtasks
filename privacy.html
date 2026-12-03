@@ -17,10 +17,10 @@
 <nav aria-label="Main"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="mailto:ho.alex@gmail.com">Contact</a></li></ul></nav>
 </div></header>
 <main id="main"><div class="doc-layout">
-<nav class="toc" aria-label="On this page"><ul><li><a href="#who-we-are">Who we are</a></li><li><a href="#we-run-no-servers">We run no servers</a></li><li><a href="#data-on-your-device">Data on your device</a></li><li><a href="#what-is-synced-to-your-drive">What is synced to your Drive</a></li><li><a href="#what-we-do-not-collect">What we do not collect</a></li><li><a href="#google-account-and-google-drive">Google account and Google Drive</a></li><li><a href="#location">Location</a></li><li><a href="#permissions-and-why">Permissions and why</a></li><li><a href="#retention-and-deletion">Retention and deletion</a></li><li><a href="#exports-and-backups">Exports and backups</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#third-parties">Third parties</a></li><li><a href="#your-choices">Your choices</a></li><li><a href="#changes-to-this-policy">Changes to this policy</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<nav class="toc" aria-label="On this page"><ul><li><a href="#who-we-are">Who we are</a></li><li><a href="#we-run-no-servers">We run no servers</a></li><li><a href="#data-on-your-device">Data on your device</a></li><li><a href="#what-is-synced-to-your-drive">What is synced to your Drive</a></li><li><a href="#what-we-do-not-collect">What we do not collect</a></li><li><a href="#google-account-and-google-drive">Google account and Google Drive</a></li><li><a href="#lock-screen">Lock screen</a></li><li><a href="#location">Location</a></li><li><a href="#permissions-and-why">Permissions and why</a></li><li><a href="#retention-and-deletion">Retention and deletion</a></li><li><a href="#exports-and-backups">Exports and backups</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#third-parties">Third parties</a></li><li><a href="#your-choices">Your choices</a></li><li><a href="#changes-to-this-policy">Changes to this policy</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 <article class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 1 December 2026</p>
+<p class="meta">Effective date: 1 December 2026. Last updated: 2 December 2026</p>
 <p>Unified Tasks is an Android task and reminder app. This policy explains what data the app uses and where it goes. The short version: your tasks stay on your phone and in your own Google Drive. We never receive them.</p>
 
 <h2 id="who-we-are">Who we are</h2>
@@ -30,10 +30,10 @@
 <p>We operate no backend, database, analytics, advertising or crash-reporting service. We never receive, see or store your tasks, reminders or any other content. This website also loads no third-party resources: its fonts are hosted on the site itself, and it uses no cookies, trackers or analytics.</p>
 
 <h2 id="data-on-your-device">Data on your device</h2>
-<p>Your tasks, lists, reminders, settings and attachments are stored in the app's private storage on your device. Other apps cannot read it. Uninstalling the app removes it.</p>
+<p>Your tasks, lists, reminders, settings and attachments are stored in the app's private storage on your device. Other apps cannot read it. Uninstalling the app removes it. A few on/off flags, such as whether you have already seen the first-launch intro, are also kept only on the phone; they are not synced or included in backups. The app turns off Android's automatic cloud backup, so your tasks are not copied to Google's device backup. The only copy outside your phone is the one in your own Google Drive app folder, and only when you sign in and sync.</p>
 
 <h2 id="what-is-synced-to-your-drive">What is synced to your Drive</h2>
-<p>When sync is on, the app writes your tasks, subtasks, lists, reminders, saved places, settings and attachments to the hidden app folder in your Google Drive, so your devices stay in step and a new phone can restore everything. Only your own Google account can open that folder. Each device keeps a full local copy, so the app works offline and syncs when it is next online.</p>
+<p>When sync is on, the app writes your tasks, subtasks, lists, reminders, saved places, settings and the details of your attachments (name, type and size) to the hidden app folder in your Google Drive, so your devices stay in step and a new phone can restore everything. Only your own Google account can open that folder. The attachment files themselves stay on your phone and are not uploaded to Drive; they are only included in a backup file you create yourself. Each device keeps a full local copy, so the app works offline and syncs when it is next online.</p>
 <h2 id="what-we-do-not-collect">What we do not collect</h2>
 <ul>
 <li>No advertising ID, device fingerprint, usage analytics or crash reports are sent to us.</li>
@@ -57,6 +57,9 @@
 <li>We do not sell it.</li>
 </ul>
 
+<h2 id="lock-screen">Lock screen</h2>
+<p>By default, reminder and place notifications hide their text on the lock screen. They show only a generic message ("Reminder", with "Open Unified Tasks to see it"), and have no action buttons there. If you want the full text on the lock screen, turn on "Show reminder text on lock screen" in the app's settings. This setting is stored only on that phone and is not synced to Drive or included in backups. Android's own per-channel lock-screen settings also still apply.</p>
+
 <h2 id="location">Location</h2>
 <ul>
 <li>Location reminders use Android geofencing through Google Play services. Your location is used on your device to trigger the reminder and is never sent to us.</li>
@@ -72,18 +75,21 @@
 <li><strong>Location (foreground and background), optional:</strong> for location reminders only.</li>
 <li><strong>Boot completed:</strong> to restore your reminders after the phone restarts.</li>
 <li><strong>Network:</strong> to sync with your Google Drive and for map and address search.</li>
+<li><strong>Keep awake and background service:</strong> used by Android and Google Play services to finish a sync or deliver a location reminder; they do not give the app access to any extra data.</li>
 </ul>
 
 <h2 id="retention-and-deletion">Retention and deletion</h2>
 <ul>
 <li>Uninstalling the app removes its data on your device.</li>
-<li>The in-app "Delete my data" option removes the app's data from your Drive and revokes its access.</li>
-<li>You can also remove the app's access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+<li>The in-app "Delete my data" page (Settings, Privacy) has two separate actions, each confirmed by typing DELETE. "Delete my data in Google Drive" deletes every file the app keeps in your Drive app folder for all your devices, apart from one tiny marker file that holds only a timestamp and tells your other devices that the data was deleted, then signs you out on that phone and revokes the app's access to your Google Drive (see below). Your other devices stop syncing and keep their local copies. "Delete everything on this phone" deletes all tasks, reminders, attachments, local backups and settings on that phone and leaves the app as freshly installed. Neither action changes the other.</li>
+<li>Signing out, "Delete my data in Google Drive" and "Delete everything on this phone" also ask Google to revoke the app's access to your Google Drive, so no separate step is needed. If Google does not confirm the revoke, the app tells you, and you can remove the app's access yourself at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. You can use that page at any time.</li>
+<li><strong>Deleted tasks:</strong> when you delete a task, its text (title, notes, checklist items, attachment names, reminder text and history values) is wiped from your phone once every device that syncs with your Drive has seen the deletion, or after 30 days, whichever comes first. If you are not signed in, it is wiped shortly after a brief undo period (up to an hour). Until then, and afterwards in other places, copies can remain: in older sync files in your own Drive app folder until they are cleaned up, and in any backup or export file you made, which the app does not change.</li>
+<li><strong>Switching Google account:</strong> when you choose "Use a different Google account", the app asks whether to start empty or to copy this phone's tasks to the new account. If you start empty, the app first saves this phone's tasks as a backup on the phone, then clears the phone and signs in to the new account fresh; that backup is kept until you delete it. If you copy, this phone's tasks are uploaded to the new account's Drive app folder.</li>
 <li>Hidden app data can also be deleted from Google Drive's settings, under "Manage apps". The exact location may vary as Google changes its interface.</li>
 </ul>
 
 <h2 id="exports-and-backups">Exports and backups</h2>
-<p>Any export or backup file you create is your own file. You decide where it is kept and who sees it.</p>
+<p>Any export or backup file you create is your own file. You decide where it is kept and who sees it. The app also keeps a few automatic safety copies of your data in its private storage on your phone, for example just before a restore or before you start empty on a new Google account. They are removed when you uninstall the app. Any file you export to a folder you choose is yours to keep or delete.</p>
 
 <h2 id="security">Security</h2>
 <p>Data sent to Google travels over HTTPS. Data in your Drive is protected by your Google account, so keep that account secure.</p>
@@ -94,7 +100,7 @@
 <h2 id="third-parties">Third parties</h2>
 <p>The only outside services involved are Google's: Google sign-in and Drive for sync, Google Play services for geofencing and notifications support, and Google Maps for the map picker. We do not share your data with anyone else, because we do not have it.</p>
 <h2 id="your-choices">Your choices</h2>
-<p>You can sign out, delete your cloud data, deny or revoke any permission, or uninstall at any time. If you never sign in to Google, nothing is synced to Drive.</p>
+<p>You can sign out (which also revokes the app's Drive access), delete your cloud data, deny or revoke any permission, or uninstall at any time. If you never sign in to Google, nothing is synced to Drive.</p>
 
 <h2 id="changes-to-this-policy">Changes to this policy</h2>
 <p>If this policy changes, we will update this page and its effective date.</p>
